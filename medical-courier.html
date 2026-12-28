@@ -30,6 +30,8 @@
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px;gap:12px;flex-wrap:wrap;}
   .brand{font-weight:700;font-size:16px;letter-spacing:.01em;display:inline-flex;align-items:center;gap:10px;}
   .brand-medallion{width:38px;height:38px;border-radius:50%;flex:none;}
+  .title-medallion{width:150px;height:auto;flex:none;}
+  @media (max-width:700px){.title-medallion{width:140px;}}
   .brand em{font-style:normal;color:var(--teal);}
   .topbar .phone{font-weight:700;font-size:16px;color:#fff;text-decoration:none;white-space:nowrap;}
   .topbar .exam-link{color:#bcd6e8;text-decoration:none;font-size:14px;margin-right:18px;}
@@ -37,6 +39,8 @@
 
   /* Hero */
   .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding-top:52px;padding-bottom:52px;}
+  .hero-side{display:flex;flex-direction:column;align-items:center;gap:18px;}
+  .hero-side figure{margin:0;}
   .eyebrow{color:var(--teal);letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;font-weight:700;margin-bottom:14px;}
   .hero h1{font-size:44px;line-height:1.12;margin-bottom:16px;}
   .hero p.lede{font-size:17.5px;color:var(--text);margin-bottom:24px;}
@@ -159,9 +163,12 @@
       <a class="btn btn-outline" href="https://exam.estimatixxtraining.com">Take the Final Exam</a>
       <p class="fineprint">Secure checkout by Stripe. Prefer to enroll by phone? Call <a href="tel:+18006410027">1-800-641-0027</a> — either way you get the full course and your personal one-time exam access code.</p>
     </div>
-    <figure>
-      <img src="Courier_Hero_Image.webp" alt="Independent medical courier carrying a specimen transport case">
-    </figure>
+    <div class="hero-side">
+      <img class="title-medallion" src="medallion.png" alt="Estimatixx Claims Solutions Training certificate seal">
+      <figure>
+        <img src="Courier_Hero_Image.webp" alt="Independent medical courier carrying a specimen transport case">
+      </figure>
+    </div>
   </div>
 </div>
 
