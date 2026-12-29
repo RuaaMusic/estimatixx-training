@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios Ambientales Hospitalarios — Estimatixx Claims Solutions Training</title>
+<meta name="description" content="Servicios Ambientales Hospitalarios — Limpieza y Seguridad Ambiental, de Estimatixx Claims Solutions Training. $95, aproximadamente 12 horas, en línea y a su propio ritmo, en español y en inglés. Limpieza de habitaciones de pacientes, desinfección, limpieza terminal, residuos y ropa de cama hospitalaria, y seguridad ambiental — con un examen final de 50 preguntas y Certificado de Finalización al 80%.">
+<style>
+  :root{
+    --navy:#0e2a47;
+    --navy-dark:#0a1f36;
+    --teal:#0e8a94;
+    --teal-dark:#0b6e77;
+    --gold:#c9a227;
+    --text:#22303c;
+    --muted:#5b6b78;
+    --bg:#f7f9fb;
+    --surface:#ffffff;
+    --border:#d8e0e8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;}
+  h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:var(--navy);}
+  a{color:var(--teal-dark);}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
+
+  /* Top bar */
+  .topbar{background:var(--navy);color:#fff;}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px;gap:12px;flex-wrap:wrap;}
+  .brand{font-weight:700;font-size:16px;letter-spacing:.01em;display:inline-flex;align-items:center;gap:10px;}
+  .brand-medallion{width:38px;height:38px;border-radius:50%;flex:none;}
+  .title-medallion{width:170px;height:auto;flex:none;}
+  @media (max-width:700px){.hero .wrap{flex-direction:column;}.title-medallion{display:block;margin:4px auto 0;width:140px;}}
+  .brand em{font-style:normal;color:var(--teal);}
+  .topbar .phone{font-weight:700;font-size:16px;color:#fff;text-decoration:none;white-space:nowrap;}
+  .topbar .exam-link{color:#bcd6e8;text-decoration:none;font-size:14px;margin-right:18px;}
+  .topbar .exam-link:hover{color:#fff;}
+
+  /* Hero */
+  .hero .wrap{padding-top:52px;padding-bottom:52px;display:flex;align-items:flex-start;gap:30px;}
+  .hero .wrap>div{flex:1;min-width:0;}
+  .eyebrow{color:var(--teal);letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;font-weight:700;margin-bottom:14px;}
+  .hero h1{font-size:44px;line-height:1.12;margin-bottom:16px;}
+  .hero p.lede{font-size:17.5px;color:var(--text);margin-bottom:24px;max-width:820px;}
+  .stats{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px;}
+  .stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 18px;}
+  .stat strong{display:block;font-size:21px;color:var(--navy);line-height:1.15;font-family:Georgia,'Times New Roman',serif;}
+  .stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;}
+  .btn{display:inline-block;font-weight:700;font-size:16px;padding:13px 26px;border-radius:8px;text-decoration:none;margin-right:10px;margin-bottom:8px;}
+  .btn-navy{background:var(--navy);color:#fff;}
+  .btn-navy:hover{background:var(--navy-dark);}
+  .btn-outline{background:transparent;color:var(--teal-dark);border:2px solid var(--teal);}
+  .btn-outline:hover{background:#eaf4f5;}
+  .hero .fineprint{margin-top:10px;font-size:13.5px;color:var(--muted);}
+  .hero-photo{display:block;width:100%;height:auto;border-radius:14px;margin-top:30px;box-shadow:0 10px 30px rgba(10,31,54,.18);}
+  .field-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px;}
+  .field-strip figure{margin:0;}
+  .field-strip img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 6px 18px rgba(10,31,54,.15);}
+  .field-strip figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.45;}
+  @media(max-width:820px){.field-strip{grid-template-columns:1fr;}}
+
+  section{padding:54px 0;}
+  section.white{background:var(--surface);}
+  h2{font-size:30px;margin-bottom:10px;line-height:1.2;}
+  .section-lede{color:var(--muted);max-width:760px;margin-bottom:30px;font-size:16.5px;}
+
+  /* Role */
+  .opp-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;}
+  .opp-grid p{margin-bottom:14px;font-size:16.5px;}
+  .opp-grid p strong{color:var(--navy);}
+  .opp-grid ul{margin:0 0 14px 20px;font-size:16.5px;}
+  .opp-grid li{margin-bottom:8px;}
+
+  /* Three pieces */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:24px;}
+  section.white .card{background:var(--bg);}
+  .card h3{font-size:19px;margin-bottom:4px;}
+  .card .spec{font-size:12.5px;color:var(--teal-dark);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;}
+  .card p{font-size:15px;}
+
+  /* Modules */
+  .modules{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .module{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;display:flex;gap:16px;}
+  .module .num{flex:0 0 42px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;font-family:Georgia,'Times New Roman',serif;}
+  .module h3{font-size:16.5px;line-height:1.3;margin-bottom:3px;}
+  .module .ref{font-size:12.5px;color:var(--teal-dark);font-weight:700;}
+  .module .time{font-size:12.5px;color:var(--muted);}
+  .module p{font-size:14.5px;margin-top:6px;}
+
+  /* Exam band */
+  .exam-band{background:var(--navy);color:#e8f0f7;}
+  .exam-band h2{color:#fff;}
+  .exam-band .section-lede{color:#bcd6e8;}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step;}
+  .step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:20px;}
+  .step .n{font-size:30px;font-weight:800;color:var(--teal);line-height:1;margin-bottom:8px;font-family:Georgia,'Times New Roman',serif;}
+  .step h3{color:#fff;font-size:16.5px;margin-bottom:6px;}
+  .step p{font-size:14.5px;}
+  .step a{color:#7fd4dc;font-weight:700;}
+
+  /* Enroll */
+  .checklist{list-style:none;margin-bottom:22px;}
+  .checklist li{position:relative;padding:10px 0 10px 30px;border-bottom:1px solid var(--border);font-size:15.5px;}
+  .checklist li:last-child{border-bottom:none;}
+  .checklist li::before{content:"\2713";position:absolute;left:2px;top:10px;color:var(--teal);font-weight:800;}
+  .enroll .soon{margin-top:12px;font-size:13.5px;color:var(--muted);}
+
+  /* Notes */
+  .note-box{background:var(--surface);border:1px solid var(--border);border-left:6px solid var(--gold);border-radius:8px;padding:20px 24px;margin-bottom:18px;}
+  .note-box h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;font-family:'Segoe UI',Arial,Helvetica,sans-serif;}
+  .note-box p{font-size:15px;}
+  .certificate-note{overflow:hidden;}
+  .medallion{width:136px;height:auto;float:right;margin:0 0 12px 20px;}
+  @media (max-width:560px){.medallion{float:none;display:block;margin:0 auto 14px;}}
+
+  footer{background:var(--surface);border-top:1px solid var(--border);color:var(--muted);padding:30px 0;font-size:14.5px;text-align:center;}
+  footer strong{color:var(--navy);}
+  footer a{color:var(--teal-dark);text-decoration:none;font-weight:700;}
+
+  @media (max-width:820px){
+    .hero .wrap{padding-top:38px;padding-bottom:38px;}
+    .hero h1{font-size:33px;}
+    .opp-grid{grid-template-columns:1fr;}
+    .cards,.modules{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr 1fr;}
+    section{padding:42px 0;}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" style="text-decoration:none;color:inherit;"><img class="brand-medallion" src="medallion.png" alt="">Estimatixx Claims Solutions <em>Training</em></a>
+    <div>
+      <a class="exam-link" href="index.html">Todos los cursos</a>
+      <a class="exam-link" href="environmental-services.html">English</a>
+      <a class="exam-link" href="sales.html">Equipo de ventas</a>
+      <a class="phone" href="tel:+18006410027">1-800-641-0027</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Un curso independiente de Estimatixx Claims Solutions, LLC</div>
+      <h1>Servicios Ambientales Hospitalarios</h1>
+      <p class="lede"><strong>Limpieza y Seguridad Ambiental.</strong> Cada habitación de paciente limpiada correctamente, cada superficie desinfectada durante todo su tiempo de contacto, cada bolsa de residuos bien cerrada — así es como un hospital evita que las infecciones pasen de un paciente a otro, y ese es el trabajo del equipo de servicios ambientales (EVS, por sus siglas en inglés). Este curso enseña la base real de conocimientos de ese trabajo — prevención de infecciones, precauciones, limpieza y desinfección, limpieza terminal, residuos y ropa de cama hospitalaria, y las normas federales de seguridad que protegen al trabajador — para que usted llegue a un departamento de EVS <strong>preparado para el trabajo de servicios ambientales hospitalarios</strong>.</p>
+      <div class="stats">
+        <div class="stat"><strong>$95</strong><span>Curso completo</span></div>
+        <div class="stat"><strong>&asymp;12 horas</strong><span>En línea, a su propio ritmo</span></div>
+        <div class="stat"><strong>14</strong><span>Módulos</span></div>
+        <div class="stat"><strong>80%</strong><span>Para obtener el certificado</span></div>
+      </div>
+      <a class="btn btn-navy" href="https://buy.stripe.com/dRmfZig6wfEvcN851T7IY08">Inscríbase — $95</a>
+      <a class="btn btn-outline" href="environmental-services.html">View in English</a>
+      <p class="fineprint">La inscripción en línea se abrirá en cuanto esté activo el enlace seguro de pago de Stripe para este curso. ¿Prefiere inscribirse por teléfono? Llame al <a href="tel:+18006410027">1-800-641-0027</a>. <strong>Disponible en español y en inglés / Available in Spanish and English</strong> — usted elige su versión al inscribirse, y su manual, su cuaderno de ejercicios, su examen y su certificado estarán en ese idioma.</p>
+    </div>
+    <img class="title-medallion" src="medallion.png" alt="Sello de certificado de Estimatixx Claims Solutions Training">
+  </div>
+</div>
+
+<section class="white">
+  <div class="wrap">
+    <h2>Dos versiones — español e inglés</h2>
+    <p class="section-lede">Available in Spanish and English. El mismo curso, el mismo estándar, en el idioma en el que usted aprende mejor. El contenido, el orden de los módulos, el estándar del examen y la nota de aprobación son idénticos en ambas versiones.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Versión en español</h3>
+        <div class="spec">Curso EVS-ES</div>
+        <p>El curso completo en español: Manual del Estudiante, Cuaderno de Ejercicios, el examen final de 50 preguntas y su Certificado de Finalización — todo en español.</p>
+      </div>
+      <div class="card">
+        <h3>Versión en inglés</h3>
+        <div class="spec">Curso EVS-EN</div>
+        <p>The full course in English: Student Manual, Student Workbook, the 50-question final examination, and your Certificate of Completion — all in English.</p>
+      </div>
+      <div class="card">
+        <h3>Un solo estándar</h3>
+        <div class="spec">El mismo examen &middot; El mismo 80%</div>
+        <p>En cualquiera de las dos versiones, usted estudia los mismos catorce módulos, presenta el mismo estándar de examen y obtiene el mismo Certificado de Finalización al alcanzar el 80% o más.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>La limpieza es trabajo clínico</h2>
+    <div class="opp-grid">
+      <div>
+        <p>Los pacientes no ven la mayor parte de lo que hace EVS — el equipo de atención sí lo ve, y depende de ello. Una baranda limpiada demasiado rápido, un desinfectante retirado antes de su tiempo de contacto, un paño de baño que termina en una mesa de bandeja: cada uno deja gérmenes esperando la siguiente mano. Los hospitales tratan los servicios ambientales como <strong>parte de la atención al paciente</strong>, no como una limpieza que ocurre al margen de ella.</p>
+        <p>Este curso enseña el trabajo tal como lo practican los hospitales — a partir de las <strong>guías de control de infecciones ambientales de los CDC</strong> y de las <strong>normas de OSHA</strong> que rigen la seguridad del trabajador: la cadena de infección, las precauciones, la desinfección correcta, la limpieza de habitaciones paso a paso, derrames y exposiciones, seguridad química, flujos de residuos y conducta profesional dentro de un equipo de atención.</p>
+      </div>
+      <div>
+        <p><strong>Dónde trabajan los técnicos de EVS:</strong></p>
+        <ul>
+          <li>Hospitales y sistemas de salud</li>
+          <li>Centros de cuidado a largo plazo y de rehabilitación</li>
+          <li>Centros de cirugía y centros ambulatorios</li>
+          <li>Empresas de apoyo y de instalaciones para el sector salud</li>
+        </ul>
+        <p>Los empleadores también se inscriben con nosotros: hospitales y centros de cuidado capacitan a sus nuevos empleados de EVS bajo un mismo estándar documentado, a <strong>$75 por asiento para grupos de 10 o más</strong>, con una lista de finalización para sus archivos. Llame al <a href="tel:+18006410027">1-800-641-0027</a> para hablar de un grupo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap">
+    <h2>Un curso, tres piezas</h2>
+    <p class="section-lede">Un sistema completo de capacitación en el idioma que usted elija: el manual, el cuaderno de ejercicios y un examen final calificado.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Manual del Estudiante</h3>
+        <div class="spec">14 módulos</div>
+        <p>El texto completo del curso: los catorce módulos, desde el papel de EVS en la seguridad del paciente hasta las precauciones, la desinfección, la limpieza terminal, las normas de OSHA, los residuos y la ropa de cama hospitalaria, la seguridad del trabajador y la conducta profesional — con los puntos clave de cada módulo expresados con claridad.</p>
+      </div>
+      <div class="card">
+        <h3>Cuaderno de Ejercicios</h3>
+        <div class="spec">14 ejercicios</div>
+        <p>Un ejercicio aplicado por cada módulo — análisis de la cadena de infección, escenarios de letreros en las puertas, una práctica de lectura de etiquetas de desinfectantes, la secuencia de la limpieza diaria, una auditoría de limpieza terminal y un escenario de derrame. Las respuestas nunca se imprimen en el cuaderno.</p>
+      </div>
+      <div class="card">
+        <h3>Examen Final</h3>
+        <div class="spec">50 preguntas &middot; 80% para aprobar</div>
+        <p>Un examen en línea, calificado y con tiempo límite, tomado de un banco de 100 preguntas, presentado en el idioma de su versión. Apruebe con el 80% (40 de 50) y su Certificado de Finalización quedará liberado. Las respuestas nunca se entregan a los estudiantes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Lo que cubren los catorce módulos</h2>
+    <p class="section-lede">Unas doce horas — instrucción más el examen final. El ejercicio de cada módulo se trabaja en el Cuaderno de Ejercicios antes del examen.</p>
+    <div class="modules">
+      <div class="module"><div class="num">1</div><div>
+        <h3>El papel de EVS en la seguridad del paciente</h3>
+        <p>Por qué la limpieza es trabajo clínico: las infecciones asociadas a la atención médica, la cadena de infección y el lugar de EVS en el equipo de prevención de infecciones.</p>
+      </div></div>
+      <div class="module"><div class="num">2</div><div>
+        <h3>Precauciones estándar e higiene de manos</h3>
+        <p>Las prácticas que se aplican con cada paciente, siempre — y la higiene de manos hecha correctamente, con agua y jabón y con desinfectante a base de alcohol.</p>
+      </div></div>
+      <div class="module"><div class="num">3</div><div>
+        <h3>Precauciones basadas en la transmisión</h3>
+        <p>Precauciones de contacto, por gotitas y por vía aérea: cómo leer el letrero de la puerta y cómo cambia la limpieza dentro de una habitación con precauciones.</p>
+      </div></div>
+      <div class="module"><div class="num">4</div><div>
+        <h3>Equipo de protección personal</h3>
+        <p>Cómo elegir el EPP según la tarea, y las secuencias para ponerse y quitarse el equipo que hacen que la protección realmente proteja.</p>
+      </div></div>
+      <div class="module"><div class="num">5</div><div>
+        <h3>Limpieza vs. desinfección</h3>
+        <p>Tres acciones diferentes, cómo leer la etiqueta de un desinfectante registrado ante la EPA, el tiempo de contacto — donde la desinfección triunfa o fracasa — y el control de la dilución.</p>
+      </div></div>
+      <div class="module"><div class="num">6</div><div>
+        <h3>La limpieza diaria</h3>
+        <p>La limpieza de la habitación ocupada: las reglas de trabajo, las superficies de alto contacto y la secuencia paso a paso — incluyendo cómo trabajar cerca del paciente.</p>
+      </div></div>
+      <div class="module"><div class="num">7</div><div>
+        <h3>Limpieza al alta y limpieza terminal</h3>
+        <p>La preparación completa de la habitación después de un alta o un traslado, y el estándar de «habitación lista» que se le debe al siguiente paciente.</p>
+      </div></div>
+      <div class="module"><div class="num">8</div><div>
+        <h3>Áreas especializadas y patógenos</h3>
+        <p><em>C. difficile</em> y <em>Candida auris</em>, quirófanos, cuidados intensivos y otras áreas de alta complejidad, y la limpieza durante brotes.</p>
+      </div></div>
+      <div class="module"><div class="num">9</div><div>
+        <h3>Derrames de sangre y fluidos corporales</h3>
+        <div class="ref">OSHA 29 CFR 1910.1030</div>
+        <p>La secuencia para limpiar un derrame, la respuesta ante una exposición en los primeros minutos y lo que la norma de Patógenos Transmitidos por la Sangre garantiza a cada trabajador cubierto.</p>
+      </div></div>
+      <div class="module"><div class="num">10</div><div>
+        <h3>Seguridad química</h3>
+        <div class="ref">OSHA 29 CFR 1910.1200</div>
+        <p>Su derecho a saber y a entender: etiquetas de envases, hojas de datos de seguridad, las reglas de nunca mezclar y el almacenamiento seguro.</p>
+      </div></div>
+      <div class="module"><div class="num">11</div><div>
+        <h3>Residuos y ropa de cama hospitalaria</h3>
+        <p>Los flujos de residuos separados donde se generan, la disciplina de bolsas y contenedores, los objetos punzocortantes y el manejo seguro de la ropa sucia desde la habitación hasta la lavandería.</p>
+      </div></div>
+      <div class="module"><div class="num">12</div><div>
+        <h3>Equipo y cuidado de pisos</h3>
+        <p>El carrito de EVS como estación móvil de trabajo, la microfibra y el código de colores, la seguridad en pisos mojados y el conocimiento básico de las máquinas de pisos.</p>
+      </div></div>
+      <div class="module"><div class="num">13</div><div>
+        <h3>Seguridad del trabajador</h3>
+        <p>Las lesiones que realmente ocurren — resbalones, torceduras, objetos punzocortantes, exposiciones — y los hábitos de levantamiento, ergonomía y reporte que las previenen.</p>
+      </div></div>
+      <div class="module"><div class="num">14</div><div>
+        <h3>Conducta profesional</h3>
+        <p>La interacción con el paciente y su dignidad, la privacidad, y la comunicación con enfermería y con el equipo de atención como un miembro activo del mismo.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="exam-band">
+  <div class="wrap">
+    <h2>El examen final, aquí mismo</h2>
+    <p class="section-lede">Cuatro pasos, de la inscripción al certificado. El examen está diseñado para que nadie lo pase sin estudiar: preguntas de escenario y de conocimiento tomadas de un banco de 100 preguntas, un límite de 90 minutos, y respuestas que nunca se entregan — un intento reprobado solo le indica qué módulos debe repasar.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div>
+        <h3>Inscríbase y reciba su código</h3>
+        <p>Inscríbase en línea por $95 mediante el pago seguro de Stripe cuando el enlace esté activo, o llame al <a href="tel:+18006410027">1-800-641-0027</a> para inscribirse por teléfono. Elija su versión — español o inglés — y reciba su código personal de acceso al examen, vinculado a su nombre y correo electrónico.</p>
+      </div>
+      <div class="step"><div class="n">2</div>
+        <h3>Estudie los catorce módulos</h3>
+        <p>Trabaje el Manual del Estudiante y el Cuaderno de Ejercicios a su propio ritmo, en el idioma de su versión, en su propio dispositivo.</p>
+      </div>
+      <div class="step"><div class="n">3</div>
+        <h3>Responda 50 preguntas en 90 minutos</h3>
+        <p>Confirme la declaración de integridad y presente el examen en línea con tiempo límite — 50 preguntas tomadas del banco de 100 preguntas del curso.</p>
+      </div>
+      <div class="step"><div class="n">4</div>
+        <h3>Certificado al 80%</h3>
+        <p>Obtenga el 80% (40 de 50) o más y su Certificado de Finalización quedará liberado — en el idioma de su versión.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="enroll">
+  <div class="wrap">
+    <h2>Inscríbase — $95</h2>
+    <p class="section-lede">Un solo precio, las dos versiones. La inscripción por teléfono ya está abierta — llame al <a href="tel:+18006410027">1-800-641-0027</a> — y la inscripción en línea se abrirá cuando el enlace de pago de Stripe de este curso esté activo.</p>
+    <ul class="checklist">
+      <li>Manual del Estudiante (14 módulos) y Cuaderno de Ejercicios (14 ejercicios) — disponibles en cuanto se inscriba, en español o en inglés</li>
+      <li>Unas 12 horas, en línea y a su propio ritmo — aprenda en su horario, en su propio dispositivo</li>
+      <li>El examen final en línea y calificado — 50 preguntas de un banco de 100, con límite de 90 minutos, en el idioma de su versión</li>
+      <li>3 intentos incluidos; cada intento adicional cuesta $15.00</li>
+      <li>Certificado de Finalización al 80% o más, liberado solo al aprobar, emitido en el idioma de su versión</li>
+      <li>Empleadores: asientos para grupos a $75 por asiento, para 10 o más, con lista de finalización — llame para más detalles</li>
+    </ul>
+    <a class="btn btn-navy" href="https://buy.stripe.com/dRmfZig6wfEvcN851T7IY08">Inscríbase — $95</a>
+    <a class="btn btn-outline" href="environmental-services.html">Enroll in English</a>
+    <p class="soon">¿Prefiere inscribirse por teléfono? Llame al <a href="tel:+18006410027">1-800-641-0027</a>.</p>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="note-box certificate-note">
+      <img class="medallion" src="medallion.png" alt="Sello de certificado de Estimatixx Claims Solutions Training">
+      <h3>Sobre el certificado</h3>
+      <p>Este curso emite un <strong>Certificado de Finalización</strong> de Estimatixx. No es una licencia ni una certificación estatal o nacional, y Estimatixx no está afiliado a ningún organismo externo de acreditación. Los hospitales y centros de cuidado capacitan y acreditan a su propio personal de servicios ambientales de forma interna, según sus propias políticas; este curso <strong>lo prepara para el trabajo de servicios ambientales hospitalarios</strong> — la base de conocimientos del oficio, enseñada a partir de las guías de control de infecciones ambientales de los CDC y de las normas de OSHA sobre Patógenos Transmitidos por la Sangre (29 CFR 1910.1030) y Comunicación de Riesgos (29 CFR 1910.1200) — para que usted llegue listo para aprender los procedimientos de su centro y para trabajar con seguridad desde el primer día.</p>
+    </div>
+    <div class="note-box">
+      <h3>Alcance — lo que cubre esta capacitación</h3>
+      <p>Este curso enseña la base de conocimientos de los servicios ambientales hospitalarios: prevención de infecciones, precauciones, limpieza y desinfección, limpieza de habitaciones, derrames, seguridad química, residuos y ropa de cama hospitalaria, equipo, seguridad del trabajador y conducta profesional. No promete empleo ni ingresos, y las decisiones de contratación pertenecen a cada hospital, centro y empleador. Las políticas de cada centro varían — a los graduados se les enseña a seguir las políticas de su propio centro, las etiquetas de los productos y las indicaciones de su supervisor cuando sean más estrictas que este curso.</p>
+    </div>
+    <div class="note-box">
+      <h3>Nota importante</h3>
+      <p>Estimatixx Claims Solutions LLC no es un empleador. Ofrecemos capacitación en línea o en persona. Cada persona es responsable de su propio negocio y de su propio camino laboral.</p>
+    </div>
+    <div class="note-box">
+      <h3>Refiera a un estudiante — gane $10</h3>
+      <p>¿Conoce a alguien a quien esta capacitación le ayudaría? Nuestro <strong>Programa de Afiliados</strong> paga a estudiantes y socios <strong>$10.00 por cada estudiante nuevo que refieran</strong> y que se inscriba con su código de afiliado. El registro está abierto — <a href="affiliates.html">regístrese como afiliado</a> y su código personal se le asigna al instante, o menciónelo al inscribirse.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong>Estimatixx Claims Solutions Training</strong> — Servicios Ambientales Hospitalarios<br>
+    Inscripción: <a href="tel:+18006410027">1-800-641-0027</a> &middot; Examen: <a href="https://exam.estimatixxtraining.com/evs">exam.estimatixxtraining.com/evs</a> &middot; <a href="index.html">Todos los cursos</a> &middot; In English: <a href="environmental-services.html">Hospital Environmental Services</a> &middot; Únase a nosotros: <a href="sales.html">Equipo de ventas</a> &middot; <a href="affiliates.html">Afiliados</a>
+  </div>
+</footer>
+
+</body>
+</html>
