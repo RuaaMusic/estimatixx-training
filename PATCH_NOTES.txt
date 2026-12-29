@@ -1,0 +1,247 @@
+ESTIMATIXX TRAINING SCHOOL SITE — PATCH NOTES
+Deploy copy prepared Dec 14, 2026 (not yet published)
+
+DOMAIN / HOSTING
+- Domain: estimatixxtraining.com (purchased by Robbie at Porkbun, Dec 14, 2026).
+- This folder is the GitHub Pages deploy copy, following the same pattern as
+  otv_site_deploy/ and dta_site_deploy/. The CNAME file in this folder contains
+  exactly: estimatixxtraining.com
+- Publishing (GitHub repo creation/push) and DNS wiring at Porkbun happen later,
+  with Robbie. Nothing in this folder has been published and no DNS has been
+  changed.
+- The site is the stand-alone training school (Estimatixx Claims Solutions
+  Training), kept fully separate from the insurance/claims business. The parent
+  LLC name appears only in the legal "not an employer" note.
+
+CONTENT
+- index.html is a single-page static site (plain HTML/CSS, no build step):
+  course presentation ($75, ~8 hours, three-piece system, web or classroom),
+  all 8 modules with OSHA 29 CFR 1910.1030 / HIPAA 45 CFR Part 164 /
+  DOT 49 CFR 172.704 & 173.199 references, the four-step enrollment flow
+  (phone enrollment at 1-800-641-0027, online payment coming soon — no buy
+  button), the not-an-employer note, and the certificate-of-completion
+  compliance note.
+- Photos are separate files referenced relatively (never inlined):
+  Courier_Hero_Image.webp, Specimen_Handling_Image.webp,
+  Medical_Courier_Training_Poster.webp — copied byte-for-byte from
+  ~/workspace/your_files/Estimatixx_Claims_Solutions_Training/.
+
+STILL OWED ONCE THE SITE IS LIVE
+- The training manual's Final Examination page says students take the exam
+  "on the course website" but prints no address. Once estimatixxtraining.com
+  is live, the manual needs its one-line print edit adding the address
+  (estimatixxtraining.com) — rebuild via
+  ~/workspace/medical_courier_build/build_course.py and re-place the PDF in
+  ~/workspace/your_files/ and the Training folder, as with the Dec 14
+  exam-instructions fix.
+- Online payment: the site intentionally has no buy button. When Stripe is
+  connected, add the $75 payment link and update the enrollment copy
+  (hero fine print, Step 1, enroll section) in the same pass.
+- Exam/records: the gated online exam (access codes, locked records,
+  certificates) lives in the course app; the public site routes enrollment
+  by phone + access code. If the exam moves onto this domain later, it
+  needs a hosted backend — GitHub Pages is static only.
+
+PATCH #4 (2026-12-14, Robbie's direction): Deck-inclusion wording clarified sitewide — the $75 online course is the Training Manual + Student Workbook + graded exam + certificate; the Instructor Deck is classroom-delivery only and is NOT part of the online course. Re-apply after any regeneration of index.html.
+
+PATCH #5 (2026-12-14 evening, Robbie's direction): Full redesign of index.html to match the workspace course page (Space estimatixx-medical-courier-training-course) in look AND wording — light background #f7f9fb, white surfaces, navy #0e2a47 / teal #0e8a94, serif display headings, navy top bar, hero with $75 / ~8 hours / 80% stat cards, "One course, three pieces" heading, navy "The final exam, right here" band, "Enroll for $75" section with poster + checklist (deck clarification and Business Guide unlock line verbatim from the course page). Main-site specifics preserved: phone enrollment (online payment still "coming soon" — the Stripe-linked Enroll build stays HELD until STRIPE_SECRET_KEY is in Netlify), the campaign section "Your Business. Your Hours. Your Future.", all 8 module entries with citations, and both disclaimer boxes. New: "Take the Final Exam" links to https://exam.estimatixxtraining.com (top bar, hero, footer). The specimen photo appears twice (opportunity section + "Built around the real work" block), mirroring the course page layout.
+
+PATCH #6 (2026-12-14 night, after Patch #5 redesign): The HELD Enroll-live build at ~/workspace/proactivity/estimatixx_return_2026-12-14/index_ENROLL_LIVE_READY.html was REBUILT from the redesigned index.html above — it previously carried the old blue-header design and "One course, two delivery systems" wording, so publishing it at Stripe go-live would have reverted Robbie's chosen look. The rebuilt held file differs from the live deploy index.html ONLY in enrollment wiring: hero + Enroll-section buttons and the Step 1 link point to the $75 Stripe Payment Link, "coming soon / by phone for now" copy removed, phone kept as backup. Deck clarification, Business Guide unlock line, campaign section and disclaimers carried verbatim. Still HELD unpublished until STRIPE_SECRET_KEY is in Netlify and verified. The superseded old-design held file was kept alongside as index_ENROLL_LIVE_OLD_BLUE_DESIGN_DO_NOT_PUBLISH.html — do not publish it.
+
+PATCH #7 (2026-12-15 night, Robbie's direction): Synced this deploy copy to the
+live Enroll-live index.html (the local copy had fallen behind the Dec 15 Stripe
+publish), then embedded the 56-second course commercial (v4) in the "Your
+Business. Your Hours. Your Future." section, full width under the opportunity
+grid: commercial.mp4 (18.7 MB, served from the repo) with
+commercial_poster.jpg poster frame, native controls, preload="none".
+Published to GitHub Pages the same night and verified live.
+
+PATCH #8 (2026-12-26, Robbie's direction): NEW PAGE patient-safety.html —
+Patient Safety Associate (Patient Safety Sitter) Training, added ALONGSIDE
+the courier course; index.html and every existing file are untouched.
+Same design system as index.html (navy #0e2a47 / teal #0e8a94, serif
+headings, stat cards, module grid, navy exam band, checklist enroll
+section, gold note boxes). Content: the role, who hires sitters, the
+three pieces (Training Manual 58pp / Student Workbook 33pp / Instructor
+Materials classroom-only), all 14 modules with times and the HIPAA /
+OSHA 29 CFR 1910.1030 citations, the exam standard (50 scenario-based
+questions, 90-minute timer, randomized, 80% = 40/50, certificate of
+completion ONLY on passing, answers never released, 3 attempts included,
+$15 additional attempts), and the honesty notes (certificate of
+completion — not a license or state/OSHA certification; employer-set
+requirements 18+ / background check; BLS CPR is a separate course, NOT
+included). Exam links point to https://exam.estimatixxtraining.com/psa.
+STRIPE PLACEHOLDER: the three Enroll buttons carry the literal href
+"__PSA_STRIPE_PAYMENT_LINK__" — replace all three with the PSA $95
+Stripe Payment Link URL the moment it is created (Stripe writes were
+blocked via the connector on 2026-12-26; see the go-live package in
+~/workspace/patient_safety_course/PSA_Go_Live_Package_2026-12-26.txt).
+Do NOT publish this page with the placeholder still in it.
+Status: built and verified locally (tag balance, class coverage, link
+inventory), NOT yet published — publish via the GitHub web-upload route
+(repo RuaaMusic/estimatixx-training) per the go-live package.
+
+PATCH #9 (2026-12-26, Robbie's direction): AFFILIATE PROGRAM mention
+added to BOTH course pages — Robbie's standing rule from today: a
+mention of the affiliate program goes with ANY class we construct.
+An identical "Refer a Student — Earn $10" note-box now sits in the
+notes section of index.html (courier) and patient-safety.html (PSA):
+students and partners earn $10.00 for every new student they refer
+who enrolls with their affiliate code; invite-only; ask at
+1-800-641-0027 or at enrollment. No other wording changed on either
+page; the PSA page still carries the __PSA_STRIPE_PAYMENT_LINK__
+placeholder (see Patch #8 — replace before publishing).
+Status: DEPLOY COPY ONLY — nothing published by this patch. The
+index.html change rides with the next site upload; patient-safety.html
+publishes per the go-live package.
+
+PATCH #10 (2026-12-26, Robbie's direction): SITE RESTRUCTURED INTO A
+COURSE CATALOG. Robbie's ask: estimatixxtraining.com used to land
+visitors directly on the Independent Medical Courier course; courses
+must now separate onto their own pages so each new course slots in as
+the catalog grows.
+- index.html is now the CATALOG HOMEPAGE: brand header, short school
+  intro (stand-alone training school, separate from claims), a
+  course-card grid — one card per course (title, one-line outcome,
+  hours/format/price facts, certificate-of-completion note, button to
+  the course page) — an "Already enrolled?" strip with the per-course
+  student doors (courier: https://exam.estimatixxtraining.com;
+  PSA: https://exam.estimatixxtraining.com/psa), and the usual footer
+  (1-800-641-0027). The grid carries an HTML comment: to add a course,
+  copy one .course-card block and point its button at the new course's
+  page. THE CATALOG PATTERN FOR EVERY FUTURE COURSE: (1) build the
+  course its own page in the site design system, (2) add its card to
+  the index.html grid, (3) add its student door to the "Already
+  enrolled?" strip once its exam exists.
+- medical-courier.html is NEW: the former index.html courier page,
+  moved intact — every section and all copy unchanged (verified by
+  diff: the only differences from the old index.html are two added
+  navigation links — an "All Courses" top-bar link and footer
+  cross-links to the catalog and the PSA page). The $75 Stripe enroll
+  link is unchanged. Nothing that linked to the courier course as the
+  homepage survives: the PSA page footer now points at
+  medical-courier.html for the courier course.
+- patient-safety.html: navigation updated only — an "All Courses"
+  top-bar link back to the catalog, and the footer courier cross-link
+  repointed from index.html to medical-courier.html, with an "All
+  Courses" footer link added. The affiliate note-box (Patch #9) and
+  the __PSA_STRIPE_PAYMENT_LINK__ placeholder (Patch #8) are
+  untouched.
+- The affiliate note-box from Patch #9 moved WITH the courier page to
+  medical-courier.html, intact. The catalog homepage itself carries no
+  affiliate box (the mentions live on the course pages).
+- Root URL unchanged: estimatixxtraining.com still lands on
+  index.html — it is now the catalog, and the courier course is one
+  click from it at medical-courier.html. No live URL breaks.
+Status: DEPLOY COPY ONLY — nothing published by this patch. The
+publish set and order are in the go-live package
+(~/workspace/patient_safety_course/PSA_Go_Live_Package_2026-12-26.txt),
+Step 3, as updated by this patch.
+
+PATCH #11 (2026-12-26, Robbie's direction): NEW PAGE sales.html — the
+"Sales Representatives" recruiting front door. Public page only: the
+pitch (sell PSA Training $95 and Independent Medical Courier Training
+$75 to hospitals, colleges and care facilities across VA/DC/MD), the
+commission plan table (individual 20% = $19.00 PSA / $15.00 Courier per
+seat; group/cohort 25%; accounts $2,500+ 30%; reorders 10% for 12
+months; paid monthly on collected tuition after the refund window;
+independent contractor 1099, commission-only — no salary or draw,
+stated plainly), the poster's "Who fits" wording, and How to Apply in
+three steps. The downloadable application is the ONLY kit file posted:
+assets/Estimatixx_Sales_Rep_Application.pdf (fillable, 3 pages);
+applicants email the completed form to
+Robert.estimatixxclaims25@gmail.com — Attn: Sales. The page states the
+full Sales Team Kit (playbook, deck, scripts, capture sheet) is
+provided when a representative is accepted — no internal kit file is
+public. Page built in the site design system (index.html CSS verbatim
+plus a token-based plan-table/steps addition); medallion in the footer;
+the only phone number anywhere is 1-800-641-0027.
+- Nav: a "Sales Team" link to sales.html added to the top bar AND the
+  footer of index.html, medical-courier.html and patient-safety.html —
+  verified by diff against live: those two additions are the ONLY
+  changes on each page.
+Status: DEPLOY COPY ONLY at build time — publish set is sales.html,
+assets/Estimatixx_Sales_Rep_Application.pdf, index.html,
+medical-courier.html, patient-safety.html via the GitHub web-upload
+route to RuaaMusic/estimatixx-training main.
+
+PATCH #12 — Public affiliate registration (Dec 26, 2026, Robbie's direction)
+- NEW PAGE affiliates.html: the Affiliate Program front door. What the
+  program is ("Refer a Student — Earn $10"), how it works in 3 steps
+  (register → get your code instantly → share it; $10.00 per completed
+  sale flagged with your code, on either course), the honest rules in
+  brief (tracked by code only — no flag, no commission; vests 14 days,
+  paid monthly in arrears on sales that stuck; NO self-referral;
+  never promise income or job placement; Certificate of Completion
+  wording), and the REGISTRATION FORM (name, email, optional phone,
+  rules-acknowledgment checkbox, hidden honeypot). On submit it POSTs
+  to https://exam.estimatixxtraining.com/api/register-affiliate; the
+  success state shows the assigned code big and clear with save-it
+  guidance; a duplicate email shows the existing code instead.
+  Program moved from invite-only to OPEN registration: the system
+  assigns the code (format AFF-<FIRSTNAME>) and the record lands in
+  the exam portal's registry and the owner window's affiliate
+  register. Sales reps may also register as affiliates (noted on the
+  page); the sales role itself stays application-based.
+- Affiliate boxes on medical-courier.html and patient-safety.html:
+  invite-only wording replaced with an open-registration invitation
+  linking affiliates.html. The same box ADDED to index.html (Robbie
+  settled the open homepage question: yes).
+- Footer: an "Affiliates" link to affiliates.html added on index,
+  medical-courier, patient-safety and sales pages.
+Status: DEPLOY COPY ONLY — publish set is affiliates.html (new),
+index.html, medical-courier.html, patient-safety.html, sales.html via
+the GitHub web-upload route to RuaaMusic/estimatixx-training main.
+The endpoint ships separately with the exam app (RuaaMusic/
+estimatixx-exam): netlify/functions/register-affiliate.mjs plus the
+merged-registry changes in _lib/affiliates.mjs.
+
+PATCH #11 (Dec 28, 2026) — CONTENTS SPECIALIST (CTS) COURSE PAGE + CATALOG
+- NEW contents-specialist.html: full course page for Contents Specialist
+  Training ($295 Online / $350 Full Program with graded practicum), modeled
+  on patient-safety.html. Stripe links are placeholders
+  __CTS_STRIPE_PAYMENT_LINK__ (x3) and __CTS_STRIPE_FULL_LINK__ (x3) until
+  the Estimatixx Stripe Payment Links are created — DO NOT publish with
+  placeholders in place.
+- index.html: meta description now lists all three courses; new CTS
+  course card in the catalog grid; new Contents Specialist door in the
+  "Already enrolled?" strip (exam.estimatixxtraining.com/cts).
+- Publish contents-specialist.html + index.html together, after the
+  placeholder replacement.
+
+PATCH #12 (Dec 28, 2026) — SALES PAGE: CONTENTS SPECIALIST + COMMISSION
+- sales.html: meta description, hero lede, "What you'll sell" copy and
+  fact boxes now include Contents Specialist Training ($295 Online /
+  $350 Full Program with graded practicum) and its buyers (restoration
+  and contents companies).
+- Commission table: individual row now shows the CTS per-seat dollars
+  ($59.00 Online / $70.00 Full Program at 20%); group row notes CTS
+  cohorts at $249/seat (10+); worked-example line under the table
+  (10-seat cohort = $622.50 at 25%; $2,500+ accounts at 30%).
+- Publish sales.html alone.
+
+PATCH #13 (Dec 28, 2026) — CTS PAGE PHOTOS
+- Four photorealistic field photos generated for the course:
+  cts-fire-loss.jpg (hero — specialist with camera + clipboard in a
+  fire-damaged living room), cts-water-walkthrough.jpg (specialist +
+  homeowner in a water-damaged home), cts-documentation.jpg (clipboard
+  close-up, tagged charred chair), cts-packout.jpg (pack-out scene).
+- contents-specialist.html: hero photo added (existing .hero-photo
+  style), new "The work, in the field" strip section with the other
+  three photos + captions. Originals kept in
+  ~/workspace/contents_specialist_course/photos/.
+- Publish contents-specialist.html + the four JPGs.
+
+#14 — Dec 28, 2026: Sales team photo on the sales page (Robbie's pick of two generated options).
+- NEW sales-team-portrait.jpg at repo root (photorealistic five-person sales team, navy office portrait, 2048x1152).
+- sales.html: .hero-img style added; portrait inserted in the hero under the lede, alt "The Estimatixx sales team".
+- A matching "Join The Sales Team" recruitment poster (1080x1350, same photo, commission plan panel) was built for Robbie's review, held in ~/workspace/estimatixx_sales_team/ — not published to the site.
+
+#15 — Dec 28, 2026: Medallion added to the header of every page (Robbie's direction).
+- All six pages (index, affiliates, contents-specialist, medical-courier, patient-safety, sales): the certificate medallion (medallion.png, already at repo root) now sits in the topbar beside the "Estimatixx Claims Solutions Training" brand text — .brand is now inline-flex with a 38px round .brand-medallion image. Body/footer medallion placements unchanged.
+#15b — Dec 28, 2026 (supersedes #15): Robbie clarified — a LARGE medallion beside each page TITLE, not the small header one. The 38px topbar medallion from #15 was reverted on all six pages; instead a 150px .title-medallion now floats beside the H1 in the hero of every page (stacks centered above the title on mobile). Footer/body medallions unchanged.
+#15c — Dec 28, 2026 (supersedes #15b): Robbie clarified placement — the large medallion goes TO THE RIGHT of the header description. All six pages restructured: hero is now a two-column layout, description text left, 170px medallion right (Medical Courier keeps its photo in the right column with the medallion stacked above it). Mobile: stacks centered.
+#15d — Dec 28, 2026 (final form): Robbie saw the small topbar medallion live and loved it ("This is sexy") — so BOTH placements ship: the 38px medallion in the header beside the brand name AND the large medallion to the right of the header description, on all six pages.
+#16 — Dec 28, 2026: sales.html topbar gains a "Rep Login" link to the new sales rep portal (exam.estimatixxtraining.com/reps), where reps log client contacts under ticket numbers.
+#17 — Dec 29, 2026: Hospital Environmental Services (EVS) course published. New pages environmental-services.html (EN) and servicios-ambientales.html (ES), both with the live $95 Stripe enrollment link; index.html gains the EVS catalog card + Environmental Services Students door; sales.html gains EVS commission lines ($19.00/seat individual; cohorts $75/seat at 10+). Enrollment-open copy verified live (no "opens when the link goes live" wording remains). Exam portal: EVS door live at exam.estimatixxtraining.com/evs (English track open; Spanish track shows coming soon until the translation review chain passes).
+#18 — Dec 29, 2026: EVS hero photo added at Robbie's direction. New image evs-hero.jpg (hospital EVS professional disinfecting a patient bed rail, cleaning cart beside her) placed as the .hero-photo on environmental-services.html (EN alt text) and servicios-ambientales.html (ES alt text), matching the PSA/CTS hero pattern.
